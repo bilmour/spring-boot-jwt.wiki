@@ -14,3 +14,4 @@ https://www.javainuse.com/spring/boot-jwt
 
 
 ## Validating JWT
+![image](https://user-images.githubusercontent.com/45788272/157853713-13c58fe0-9fec-4145-ab9b-e8a9dda68030.png)
